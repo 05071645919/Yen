@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url("assets/game-bg.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#game-container {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    color: white;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#grid {
+    margin: 20px auto;
+    width: 250px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.grid-cell {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+
+#letter-wheel {
+    margin: 20px auto;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    position: relative;
+}
+
+.letter {
+    width: 55px;
+    height: 55px;
+    background: #f8e3b5;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#status {
+    margin-top: 10px;
+    font-size: 18px;
+}
